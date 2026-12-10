@@ -1,0 +1,17 @@
+What is ExecutorService?
+What is CompletableFuture?
+CompletableFuture vs ExecutorService threads?
+What is the difference between volatile and synchronized?
+Read and Write lock uses ?
+How to create Virtual Threads and usages ?
+AtomicInteger vs voltail?
+What is the Java Memory Model (JMM) , diff stack , head, metadata?
+
+How to find and solve the other services api calls delay ?
+@Transactional working internally ?
+Kafka how to prevent multiple commit issue ?
+Kafka consumer, producer , consumer group , consumer lag, and how to prevent loss data ?
+What is you facing big challange recent days ?
+
+Project full flow and how to handleling multiple service , if one service down how to handel ?
+How to data revent to loss in multiple transactions?
